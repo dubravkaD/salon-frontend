@@ -1,0 +1,69 @@
+.promo-kod-container {
+    max-width: 600px;
+    margin: 4rem auto;
+    padding: 2rem;
+    background: var(--mint);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    font-family: 'Poppins', sans-serif;
+    color: var(--rosewood);
+    text-align: center;
+}
+
+.promo-kod-container h1 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.promo-kod-container p {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+}
+
+.promo-section {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border: 3px solid var(--peach);
+    border-radius: 20px;
+    background: white;
+}
+
+.promo-section h2 {
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    color: var(--peach);
+}
+
+.promo-kod {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--rosewood);
+    margin-bottom: 0.8rem;
+    user-select: all;
+}
+
+.promo-text {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.btn-nazad {
+    display: inline-block;
+    margin-top: 2rem;
+    font-weight: 600;
+    color: var(--peach);
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 0.6rem 1.2rem;
+    background-color: white;
+    border: 3px solid var(--peach);
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-nazad:hover {
+    background-color: var(--peach);
+    color: white;
+    text-decoration: none;
+}

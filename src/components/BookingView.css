@@ -1,0 +1,75 @@
+.bookings-list-container {
+    /* max-width: 900px; */
+    margin: 4rem auto;
+    padding: 2rem;
+    background: var(--mint);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    font-family: 'Poppins', sans-serif;
+    color: var(--rosewood);
+}
+
+.table-card {
+    background: var(--mint);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+th,
+td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+    vertical-align: middle;
+}
+
+th {
+    background-color: var(--peach);
+    color: white;
+}
+
+select,
+input {
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border: 2px solid var(--peach);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    margin-top: 0.4rem;
+    background-color: white;
+    transition: border-color 0.3s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--pink);
+}
+
+button {
+    background: var(--peach);
+    color: white;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.9rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem;
+    margin-left: 0.5rem;
+}
+
+button:hover {
+    background-color: var(--rosewood);
+}
+
+.promo-input {
+    width: "200px"
+}

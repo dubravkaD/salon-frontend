@@ -1,0 +1,100 @@
+.booking-form-container {
+    /* max-width: 900px; */
+    margin: 4rem auto;
+    padding: 2rem;
+    background: var(--mint);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    font-family: 'Poppins', sans-serif;
+    color: var(--rosewood);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    /* table-layout: auto; */
+}
+
+th,
+td {
+    padding: 0.75rem;
+    /* margin: 1rem; */
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+    vertical-align: middle;
+}
+
+th {
+    background-color: var(--peach);
+    color: white;
+}
+
+select {
+    width: 100%;
+    padding: 0.5rem;
+    border: 2px solid var(--peach);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    margin-top: 0.4rem;
+    background-color: white;
+    transition: border-color 0.3s ease;
+}
+
+select:focus {
+    border-color: var(--pink);
+}
+
+input[type="datetime-local"] {
+    width: 75%;
+}
+
+/* .promo-section {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.5rem;
+} */
+
+.summary {
+    padding: 1rem;
+    border-radius: 8px;
+    background: #fff3f3;
+    font-weight: 500;
+}
+
+button.secondary {
+    background: transparent;
+    color: var(--rosewood);
+    border: 2px solid var(--peach);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.9rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem;
+}
+
+button.secondary:hover {
+    background: var(--peach);
+    color: white;
+}
+
+input {
+    padding: 0.6rem 0.8rem;
+    border: 2px solid var(--peach);
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-top: 0.4rem;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+    width: 10rem;
+}
+
+input:focus {
+    border-color: var(--pink);
+}
+
+label {
+    font-weight: 600;
+}

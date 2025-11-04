@@ -1,0 +1,25 @@
+footer {
+    height: 60vh;
+    background: var(--rosewood);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer .hours {
+    margin: 1.5rem 0;
+}
+
+footer a {
+    color: var(--cream);
+    text-decoration: none;
+    margin: 0 0.5rem;
+}
+
+footer a:hover {
+    color: var(--pink);
+}
